@@ -1,0 +1,67 @@
+{
+  "test_cases": [
+    {
+      "id": "test_001",
+      "name": "Análisis SERP básico",
+      "prompt": "Analiza dónde aparece el dominio 'example.com' en los resultados de Google para la búsqueda 'SEO Barcelona'. Necesito saber todas sus posiciones, URLs exactas, títulos y descripción, además de una estimación de tráfico.",
+      "expected_output": "Reporte detallado con posiciones encontradas, URLs, títulos, descripciones y CTR estimado",
+      "category": "basic_analysis"
+    },
+    {
+      "id": "test_002",
+      "name": "Verificación de ranking múltiple",
+      "prompt": "Quiero verificar en qué posiciones aparece 'mueblesonline.es' en Google para la búsqueda 'muebles baratos online'. Dame todas las posiciones encontradas.",
+      "expected_output": "Lista de todas las posiciones del dominio con métricas de tráfico estimado",
+      "category": "multi_position"
+    },
+    {
+      "id": "test_003",
+      "name": "Análisis competitivo SERP",
+      "prompt": "Analiza el SERP para 'hosting web' y dime dónde posiciona mi dominio 'mihosting.com'. Quiero ver posición, CTR estimado y comparativa con los top 3.",
+      "expected_output": "Posiciones del dominio + análisis competitivo con contexto de top 3",
+      "category": "competitive"
+    },
+    {
+      "id": "test_004",
+      "name": "Sin resultados encontrados",
+      "prompt": "Busca dónde aparece 'dominio-inexistente-12345.com' en Google para 'marketing digital'. ¿Cuál es el resultado?",
+      "expected_output": "Mensaje claro indicando que no se encontraron posiciones del dominio",
+      "category": "edge_case"
+    },
+    {
+      "id": "test_005",
+      "name": "Búsqueda con geolocalización",
+      "prompt": "Quiero analizar el SERP para 'plomero Barcelona' y verificar dónde está 'fontaneriabarcelona.es'. Es importante tener en cuenta la geolocalización.",
+      "expected_output": "Análisis SERP geo-específico con posiciones encontradas",
+      "category": "geo_search"
+    },
+    {
+      "id": "test_006",
+      "name": "Análisis de múltiples URLs del mismo dominio",
+      "prompt": "Analiza 'ejemplo.es' en Google para 'marketing digital'. Quiero ver todas sus URLs en los resultados, aunque sea en varias posiciones diferentes.",
+      "expected_output": "Listado completo de todas las URLs del dominio encontradas en SERP con sus posiciones",
+      "category": "multi_url"
+    },
+    {
+      "id": "test_007",
+      "name": "Extracción de datos SERP completa",
+      "prompt": "Para la búsqueda 'agencia marketing madrid', extrae todos los datos completos de la posición 1 al 20: dominio, URL, título, descripción, estimación de tráfico. Especialmente, quiero identificar 'agenciamarketing.es'.",
+      "expected_output": "Datos estructurados de top 20 con enfoque en el dominio objetivo",
+      "category": "full_data"
+    },
+    {
+      "id": "test_008",
+      "name": "Análisis de intención de búsqueda",
+      "prompt": "Analiza el SERP para 'comprar sillas online' donde aparece 'tienda-furniture.com'. ¿Cuál es la intención de búsqueda y cómo se posiciona?",
+      "expected_output": "Análisis SERP + contexto de intención de búsqueda",
+      "category": "intent_analysis"
+    }
+  ],
+  "evaluation_criteria": {
+    "correctness": "¿Se identifican correctamente todas las posiciones del dominio?",
+    "completeness": "¿Se incluyen todos los datos solicitados (URL, título, descripción, CTR)?",
+    "clarity": "¿Es el reporte fácil de entender y bien estructurado?",
+    "accuracy": "¿Las estimaciones de tráfico son realistas basadas en posición?",
+    "actionability": "¿Las recomendaciones son útiles y accionables?"
+  }
+}
